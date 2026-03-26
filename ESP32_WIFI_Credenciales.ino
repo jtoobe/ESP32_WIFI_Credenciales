@@ -15,7 +15,7 @@ WiFiClient wifiClient;
 
 
 const char* defaultSSID     = "UA-Alumnos";
-const char* defaultPassword = "41umn05WLC";
+const char* defaultPassword = "41umn2026";
 
 String ssid;
 String password;
